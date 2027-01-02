@@ -1,15 +1,15 @@
 {
   "product": "scrapex-engine",
-  "version": "0.4.122",
-  "tag": "engine-v0.4.122",
-  "published_at": "2027-01-02T11:06:30Z",
-  "release_url": "https://github.com/muhammadbayoumi/mbiX-hub/releases/tag/engine-v0.4.122",
+  "version": "0.4.124",
+  "tag": "engine-v0.4.124",
+  "published_at": "2027-01-02T12:22:08Z",
+  "release_url": "https://github.com/muhammadbayoumi/mbiX-hub/releases/tag/engine-v0.4.124",
   "minimum_extension_version": "0.3.19",
   "protocol_version": 1,
   "installer": {
     "name": "scrapex-engine.exe",
-    "url": "https://github.com/muhammadbayoumi/mbiX-hub/releases/download/engine-v0.4.122/scrapex-engine.exe",
-    "bytes": 40093997,
-    "sha256": "fd7e4b12de5e42f94566ff613566aaf3427fb796b9f37ee516b59f9b419643f0"
+    "url": "https://github.com/muhammadbayoumi/mbiX-hub/releases/download/engine-v0.4.124/scrapex-engine.exe",
+    "bytes": 40098747,
+    "sha256": "7d1a0d1b51470fe69fc9959be6738bfdb2805941b44c832431417faca9f94548"
   }
 }
